@@ -66,6 +66,6 @@ User Inputs → Projection Engine → Inflation/Longevity Simulation → Risk Sc
 - [ ] Tax planning and optimization for retirement corpus
 - [ ] Multi-currency support for NRIs
 
-Made with ❤️ by the PensionRadar AI Team
+Made with ❤️ by Tanya garg
 
 
